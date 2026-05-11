@@ -1,0 +1,301 @@
+client_id,nom,email,ville,date_inscription,segment
+656cfa8f-d2e0-4827-903a-ada2a156aa48,Alexandre Lenoir,tvallet@example.org,Rabat,2026-04-15,Nouveau
+1b43c85b-2833-4f33-a53e-15fd3de9d81e,Gérard Pruvost-Chauvin,hgimenez@example.com,Tanger,2025-09-02,VIP
+07edc138-8e9c-4742-9b0f-99bb76fe7901,Maggie Vaillant-Étienne,duprebernadette@example.net,Marrakech,2026-01-26,Nouveau
+930e8076-92e1-4130-ba70-7116cd6e486e,Daniel-Jean Leduc,whernandez@example.net,Kenitra,2026-02-10,Nouveau
+43efb01e-9e59-4be9-b3a3-87118bd71868,Anastasie-Margaret Hoareau,francoise17@example.org,Meknes,2026-04-08,VIP
+f344cccf-deef-4a59-bc85-8c4d9c6a088f,Marianne-Clémence Fernandez,pgoncalves@example.net,Rabat,2025-09-29,VIP
+c16cae18-c4ea-41fb-9e78-a65308e130e9,Franck Da Costa,louise78@example.net,Kenitra,2024-09-01,VIP
+5eea0452-abb3-44d5-8dfd-fa451702a833,Frédéric Gimenez,bramos@example.net,Kenitra,2025-10-19,Nouveau
+2d964ea6-1af6-4569-b521-96da50923cf8,Jérôme Carpentier,mdelahaye@example.com,Kenitra,2025-03-07,VIP
+6ef54b8b-0ab2-4b22-bf0b-6da8f4f54e7b,Célina Pons,noelalves@example.net,Oujda,2024-09-14,Standard
+99eb46d0-276a-487a-8cd7-a5b3914bf784,Vincent Léger,martine15@example.net,Casablanca,2025-11-28,Nouveau
+a7edf584-528d-4fd5-830d-f3843f28a0e4,Denis Lucas,ablondel@example.com,Meknes,2025-05-27,Standard
+00837ab1-c01e-4162-8267-a9ef2e749112,Margaux Breton,wpons@example.com,Marrakech,2025-10-02,Standard
+6f16b8a6-c0ad-49ae-88c2-744e75569a93,Zoé Briand,dguerin@example.org,Rabat,2026-02-05,Standard
+11f77a6c-60e4-4f2d-bb6b-5a5fd1f10ba7,Frédéric Sanchez,frederic96@example.com,Rabat,2025-05-08,Standard
+1b2ce671-bcc4-4638-b8ac-3f52e4ca1161,Édouard Prévost du Robin,eleonorepinto@example.net,Tetouan,2025-08-13,VIP
+cb19e180-1fab-4600-8719-33ae35c7bb5a,Véronique Colin,vincent66@example.org,Oujda,2024-11-07,VIP
+58a55782-f353-4636-b2f3-4090ea127c4c,Juliette Lopez,richard08@example.net,Meknes,2026-02-19,Nouveau
+6c6dce65-6d7a-4607-9dde-736cb0b5c4bf,Simone-Suzanne Pires,nathaliebouvier@example.net,Tanger,2024-08-05,Nouveau
+06bae86c-0290-4c1b-ae2b-256088b4a908,Léon de Gillet,lombardolivie@example.com,Agadir,2024-09-26,VIP
+0cf70270-8f72-4307-91b5-4d1b4a8e3ae0,Thierry Pineau,valentine59@example.org,Rabat,2026-03-25,Nouveau
+085f8687-33b0-4147-a1ed-e697f26aebf7,Clémence du Louis,gabrieldavid@example.org,Fes,2025-07-18,VIP
+a6e84c57-960f-4ec4-957e-80895792fc8e,Christophe Thomas,mauricedias@example.com,Fes,2026-01-27,Standard
+d5085e7c-8552-4eb1-9a63-b2274571c4e8,Océane-Manon Bailly,wagnervictor@example.org,Tanger,2025-01-31,Nouveau
+2a3abdb4-085b-4b93-8bf2-3af148cb2ceb,Valentine Antoine,andremargaud@example.net,Agadir,2025-11-25,Standard
+a0ed8440-7246-49e7-aa8d-cf817b3d89e4,Margot Gérard,ylesage@example.net,Agadir,2025-10-08,Nouveau
+d4a51540-752e-4883-b545-f11cbc8c7161,Grégoire Marie,aramos@example.org,Tanger,2024-05-22,Nouveau
+20d418f2-fb2d-4cc8-811e-ed6bed89611c,Agnès Pottier-Jacquot,henri95@example.org,Rabat,2024-08-25,Nouveau
+a9af941f-b5a1-4ac7-a25c-3af6acffe6e0,Isabelle Imbert,yvesdavid@example.org,Marrakech,2024-11-10,Nouveau
+cc0c9317-4874-4b75-a0b9-8ed68b1b95ed,Bertrand Guérin,margauxmahe@example.org,Fes,2025-11-24,Standard
+44029997-eb3c-4856-9c68-eb6634806adc,Xavier Coste,bertinlucy@example.net,Meknes,2025-08-07,Nouveau
+4ed55be6-c3fa-4445-a366-03a862ad9bf2,Guy Da Silva,blotnathalie@example.org,Kenitra,2025-09-28,Nouveau
+34f4251d-1ec1-4679-8556-ef883a9ae272,Nathalie Blin-Klein,bletellier@example.com,Agadir,2026-03-14,VIP
+1204cadd-8b56-4844-806a-5e92878f87a4,Alice Colas,jules16@example.com,Casablanca,2025-06-21,Standard
+8194fc64-07b2-4990-81d9-55e22d2343c6,Zacharie Fernandes Le Hamon,jdiaz@example.net,Tanger,2026-03-04,VIP
+7cfe408b-a5f5-4933-ae8d-47a490b64ec4,Catherine Rocher,brigitte27@example.net,Tetouan,2025-06-22,VIP
+9bb2f99d-7260-4219-91be-5fc42efa7196,Michel Baron-Roger,gomezmarcelle@example.org,Oujda,2025-03-31,Nouveau
+573b43df-7266-43ff-b216-00ec8e994e37,Aimé de Lebrun,josephguibert@example.org,Oujda,2025-12-15,Standard
+13b1b2cb-2d4c-4b56-b087-288c33e3cba7,Guy Benoit,dbrunet@example.com,Marrakech,2025-08-31,Nouveau
+9ec8b5f7-b307-4b2c-947b-1465ca85493a,Monique Merle,etienne55@example.net,Kenitra,2024-11-05,Standard
+1c1aee33-a3f2-4b87-bce8-c239f0f4c5fe,Pénélope Charles,hardyclaudine@example.net,Tetouan,2025-02-26,Nouveau
+bae49b56-70ff-40f9-8933-15fbce3f2586,Patrick du Morvan,hcharles@example.org,Meknes,2025-05-05,VIP
+f0fc502a-c88a-4acc-b9b7-ea2e91a00ed2,Éric Gauthier,madeleine56@example.com,Marrakech,2024-12-05,Standard
+23e87418-d8e7-46d3-bf7b-b919edcd349b,Nathalie de Grenier,audreymasse@example.com,Rabat,2026-03-23,VIP
+5acb9450-58b4-492f-9366-baa85767076a,Auguste Cordier,croussel@example.org,Marrakech,2024-08-06,VIP
+af5ac019-c135-4bd1-9157-28b4adb40dec,Inès Marchand,bperret@example.com,Meknes,2024-09-07,VIP
+765f8e32-e80a-49fb-8909-cd271ce8c420,Matthieu Leblanc,durandantoine@example.net,Meknes,2025-04-15,Nouveau
+64ce6049-fc3a-44b2-b4d9-4f868d96abdf,Anouk Gomes-Paris,paulbigot@example.net,Oujda,2024-11-15,Standard
+f894b267-e4b1-436b-bfc7-90475327061f,Philippe Lefèvre-Pelletier,dos-santostheodore@example.org,Kenitra,2026-04-29,Nouveau
+76fd01d5-be51-47ef-b714-7b494ad31454,Alexandria Roux,andreemichel@example.com,Rabat,2024-06-11,Nouveau
+46de2ec7-2967-45c9-836d-9ee5a1d92da4,Philippe Weber de la Michel,imercier@example.com,Tanger,2024-07-23,Standard
+0bbf62cf-eef9-4c72-8081-5dab2e491adb,Élodie Diallo,etiennemonnier@example.net,Rabat,2025-07-14,Standard
+f32e1c56-3b0d-42a5-8a88-8e9736613d9e,Auguste Charpentier de Lebrun,juliette11@example.org,Marrakech,2025-01-31,VIP
+0e2a4812-d74f-4bd4-9a76-62ea8654daab,Andrée Verdier,christiane92@example.com,Tanger,2024-12-14,VIP
+fe887a72-599d-48e6-8f04-d943b17346f3,Marianne Martel,bruneauolivier@example.com,Kenitra,2026-01-22,Nouveau
+09631d61-4f0e-420f-8486-d0bcdb8e8b9a,Olivier Daniel,louisethibault@example.org,Tanger,2024-07-25,Nouveau
+4955f4c2-749c-4c1f-a971-437de3e4818c,Thibault Weber,isabelle70@example.org,Tetouan,2025-10-19,VIP
+e410e86b-d998-4726-a56e-d409c8246c57,Pierre Garcia,aubrypauline@example.com,Agadir,2025-11-26,Nouveau
+e65909d6-024c-434b-a024-fdfa0dc19680,Josette Vincent,pagestheophile@example.com,Kenitra,2026-05-10,Nouveau
+aec9084f-3bb0-49da-8f27-472f7c6c3578,Claudine Lacroix,royereugene@example.org,Agadir,2024-12-26,VIP
+11c55978-3eb1-4151-8a79-354fdd1d3adb,Colette de la Faure,xaviervincent@example.com,Rabat,2025-05-04,Standard
+f5dd8411-ff1b-4486-a08b-a533bc315a72,Alexandria-Michelle Carre,laurent44@example.org,Fes,2026-03-12,VIP
+dfde059a-58fd-4560-a71c-7b892e23888b,William Lopes,danielgarcia@example.org,Tetouan,2026-02-19,VIP
+9d6a15c0-6f43-4b62-bb53-022a7acf3fce,Victor Dias,costacatherine@example.org,Oujda,2026-03-01,Nouveau
+032d0b3c-7a19-41e3-b879-775b65c1601f,Frédérique Martineau,frederic87@example.net,Marrakech,2025-12-30,Nouveau
+385de823-a739-4efe-a35f-d48385b32fa1,Richard Albert,laurentduhamel@example.org,Oujda,2024-10-25,VIP
+fae07bda-35d6-4af2-ac65-1b6ec578fa83,Alix Fernandez,descampshenriette@example.org,Tanger,2024-11-16,Nouveau
+3d0750c7-68a1-4e6b-bd43-9d6db9f8aa7d,Alexandria Hoarau,gosselindominique@example.net,Meknes,2025-10-06,Nouveau
+28b1e6eb-337b-4216-a643-b5f449c48dae,François Gomes,emmanuelleallain@example.org,Fes,2025-06-25,Standard
+01e9dd78-fd4f-413a-9100-cd372cf4da98,Matthieu Teixeira,gilbertrocher@example.org,Agadir,2025-02-16,Nouveau
+4739208b-f089-4e15-a483-fa7627ac3217,Gilbert Martin,jeanbonnet@example.net,Oujda,2026-01-07,VIP
+7062c267-485a-471d-972d-d05873f495ff,Isaac Gay-Joubert,elisabethferreira@example.net,Fes,2026-03-06,Standard
+7f275196-95b2-4a3d-b0d7-055c8c8bbf78,Christelle Colas,jean94@example.com,Casablanca,2024-09-15,Nouveau
+93ad9e7c-ebbb-49db-8321-f417fa8dfbc0,Laure Lenoir,josephmichaud@example.com,Fes,2024-09-15,VIP
+bc86da7a-7ccf-4802-910d-a55172bc9766,Suzanne Le Moreno,jeannelopes@example.com,Casablanca,2026-02-27,Nouveau
+46bef64a-9cd6-428c-957b-31a4f003cb74,René Ollivier,vincentthibault@example.net,Casablanca,2025-09-18,VIP
+49d94744-ef6a-4848-979a-617a97666c0e,Joséphine Lacroix,texierlouis@example.com,Casablanca,2025-06-06,VIP
+3dbd702f-d0f4-4116-bab4-7f6401cc0448,Olivier Masse,hfournier@example.com,Kenitra,2025-09-09,Standard
+26e10cfb-8cba-43f1-a304-d2707ac1f322,Monique Raynaud,xlegendre@example.net,Oujda,2025-10-03,Nouveau
+a7cd1cbf-3c10-4ecd-ba52-b50426a9438c,Nathalie Meyer de Gillet,claudele-gall@example.com,Marrakech,2024-10-03,Nouveau
+adf02a63-cfe9-4640-bd27-aea79415d979,Aurélie Ramos,sebastienguerin@example.org,Oujda,2025-09-04,Standard
+3f1979e8-8b90-43e6-bdea-9fce6ef06cb8,Paulette de la Carlier,goncalvesdavid@example.net,Meknes,2025-10-28,VIP
+6e2cc660-3c51-4a38-b75c-c30fc97b6ef3,Luc Leleu-Ferreira,matthieumartineau@example.net,Rabat,2024-07-05,Standard
+75ae884f-2dc9-4800-a8c2-acfa92869161,Alice Hebert,marinelemonnier@example.net,Agadir,2025-03-03,Standard
+29896099-4bed-4f91-9d33-f242a2b6e809,Émilie Lebrun,luce57@example.com,Oujda,2026-03-16,Nouveau
+aec80ed3-47f9-43c8-b9a3-dff8d5e51f3e,Hélène Ribeiro-Devaux,isamson@example.net,Rabat,2026-03-09,Standard
+4d3083ab-7a6a-4bd7-a21c-2252b989f354,Stéphanie-Alexandrie Lecoq,alix52@example.com,Agadir,2026-01-19,VIP
+3f0845b7-17ce-42e6-b3c2-020211b0f6db,Patrick Courtois du Olivier,rene22@example.net,Fes,2025-10-28,Nouveau
+c9c56ea3-fa40-45a4-a73b-6368a6305041,Marthe de Dupont,danielle98@example.net,Oujda,2025-12-18,Standard
+c7a28bfe-26c7-41eb-b47f-e000766e9d90,Margaret Monnier,danielmartinez@example.net,Marrakech,2025-07-29,Standard
+97807413-1e8e-40a9-9a00-c6d6949a78d9,Zoé Le Olivier,philippevidal@example.net,Fes,2026-02-22,Standard
+adfc9075-a951-4240-a348-d9d15cfa88c9,Anouk Verdier,aimee19@example.net,Kenitra,2026-01-30,VIP
+b5c44066-3261-43b4-b36e-fbe83248628e,Jacqueline Gonzalez,marcel76@example.com,Kenitra,2026-04-25,VIP
+d1fdd821-be00-4a66-81f9-20f166a37406,Zoé Gosselin,aroyer@example.net,Fes,2025-11-21,Standard
+614af97a-07ef-4242-b680-df89d30edc49,Marc Meyer,hfischer@example.org,Oujda,2025-01-03,VIP
+61472638-7b65-49d4-a11b-1c5907de38f9,Isabelle Chauveau,laetitiajoly@example.org,Meknes,2026-03-11,VIP
+82a93cf1-1070-420e-808d-cfd44e9794b4,Thibaut Noël-Lecoq,louis43@example.net,Meknes,2026-05-08,Standard
+2d8e3f19-4a47-4f20-a43c-db7d7dcee776,Luc Ferreira,henriette17@example.net,Tanger,2025-01-30,Standard
+97a34377-b330-481d-b2cb-57eb87811f90,Michel Louis,alain79@example.net,Meknes,2024-05-27,Nouveau
+4cb48eab-316d-404f-bb01-ae7327866d3d,Guillaume Meyer,hcaron@example.org,Kenitra,2024-07-02,Nouveau
+b7e8d23d-0220-40c2-a978-f773276c595f,Laurence Deschamps,fredericmoreau@example.org,Oujda,2025-12-03,VIP
+2c354e43-0582-45db-a3f7-da0ef0cbb6b5,Éric Fournier,margotboulay@example.org,Tanger,2025-09-30,VIP
+dc435578-d5e4-4513-aee4-69fc35cf668e,Margot de la Guillaume,jacquelineblondel@example.org,Tetouan,2024-11-01,VIP
+2f75b709-85e4-45ab-b9e0-310c496a7691,Joséphine Pineau-Pinto,tdumas@example.org,Agadir,2026-03-13,VIP
+6c282881-3db9-4727-9456-4355e854acd2,Édouard Hebert-Besnard,anoukbigot@example.net,Tetouan,2025-01-07,Nouveau
+ef70ab1d-b2a3-4137-a75f-68037ba934b4,Victor Hoareau,rmarin@example.com,Kenitra,2025-11-30,VIP
+989e938d-5029-48f6-b94c-9263c0aa2ad3,Isaac-Roland Peron,laure19@example.net,Kenitra,2026-02-17,VIP
+f711cc65-e3de-4af8-8571-08e1d036ced5,Alix Olivier,gerard39@example.net,Rabat,2024-09-08,VIP
+96af9a3c-1c60-4351-92a5-2301e6b82227,Paul-Henri Navarro,vandre@example.com,Fes,2025-03-23,VIP
+25bb119b-bb7a-4a22-969b-e4dd43b91fde,Julien Chartier,uhuet@example.com,Tetouan,2025-08-31,Nouveau
+495c9f26-b2e4-4c3b-9943-8b566f3c1b0f,Manon Bousquet,acollin@example.org,Tetouan,2026-03-31,Nouveau
+d8aeedff-2235-4b74-9244-fdc043912521,Pauline-Aimée Collet,rocherrichard@example.org,Rabat,2025-03-07,Nouveau
+05b9a18e-bb79-495f-bfad-2cb38a16850b,Bertrand Bodin,margaud49@example.org,Tetouan,2024-10-09,Nouveau
+5b7e914f-ba40-4267-bcde-6a877532c8e1,Arthur Jacques Le Payet,oliviemartins@example.net,Agadir,2025-08-16,VIP
+63659c3c-5320-4545-9548-5abd88a72e94,Antoine Bailly,blotcharles@example.org,Agadir,2025-09-08,Standard
+5425d99c-7e2b-4adc-9bca-f2c6ba4476b3,Émile-Emmanuel Boulanger,samsonaimee@example.com,Meknes,2025-12-27,Nouveau
+c03b5ce3-e58f-4a49-8ffa-07903b28f961,Jules-Noël Joly,nfournier@example.net,Tanger,2025-01-27,Standard
+c6fcda43-6837-4312-a3b3-6cd40182445c,Alfred Rey,bertrand92@example.com,Rabat,2026-05-01,Standard
+5af0b3fe-0e5c-4fcc-8fe6-83d111c6c2b2,Audrey de Guibert,helenerousseau@example.org,Tetouan,2024-10-11,VIP
+5052ed25-f66f-412a-82be-4cf093ecb1f9,Claudine Schneider de Pires,audreyfrancois@example.net,Rabat,2024-11-06,VIP
+45660ac6-b7a3-418f-af3c-61ebfd20b345,Clémence de la Guillaume,vroche@example.org,Kenitra,2025-08-12,VIP
+ea8d2eac-632a-4299-9435-1099b13d5ee3,Noémi Jacob,marcellebernard@example.com,Agadir,2026-03-01,VIP
+903294f6-5410-4ed0-af8b-415b3dccfcbf,Marine Léger-Caron,adriendubois@example.net,Agadir,2025-07-23,VIP
+92f72dba-4c0f-4563-a4cc-3369e7f25163,Luc Olivier-Guilbert,dorotheeturpin@example.net,Oujda,2024-10-31,Nouveau
+e809e9b8-4578-49da-9229-42ef63bf5cf1,Matthieu Gomes,susandias@example.net,Tanger,2024-08-22,Nouveau
+acd678f2-8c2d-42bc-933c-9b3ab1d9315d,Océane Rousseau,danieltherese@example.net,Kenitra,2026-05-02,Nouveau
+3bf078af-17a0-409e-9cc8-f8b9910432ea,Hortense Pires,dschmitt@example.org,Kenitra,2025-07-08,Nouveau
+abaacfb8-c9b2-476d-8ef0-d87492a990f9,Gabriel-Roger Chrétien,kcollin@example.org,Rabat,2025-12-24,Standard
+89f2a010-d0c6-4874-a75f-71a4da8eb058,Gabriel Guibert,emartel@example.net,Rabat,2026-01-21,Nouveau
+1c918ac4-39de-40f8-aea4-ac244d9b8275,Étienne Dijoux,francois13@example.net,Kenitra,2025-12-02,Standard
+3a93ff5f-5bc7-4483-8c38-09b459174565,Luce Imbert,augustin74@example.com,Tanger,2024-08-29,VIP
+4f9ca68c-2695-4374-974d-816b8fb19cc9,Mathilde Chartier,bonnetthibaut@example.org,Agadir,2025-10-14,Nouveau
+e44b4cef-d60f-4298-bc18-7d0221345eac,Émilie Lecomte,fmerle@example.com,Tanger,2024-12-09,Standard
+78164254-3b1c-4361-9ec2-a7bd075f3012,Éric Maillet de Aubert,genevievesauvage@example.net,Tanger,2026-03-19,VIP
+814b66f7-1093-4e0c-8900-aa3dc28cc5f1,Catherine Barbe Le Hamel,cbouvier@example.com,Meknes,2025-07-31,VIP
+75600c1f-722d-4d15-83a9-732c0a5e9cda,François Cordier,neveuaimee@example.com,Casablanca,2025-06-03,VIP
+d1bbc3ae-60c3-4998-853d-2a688d9dcc61,Auguste Dupré,raymondcamille@example.com,Tanger,2025-11-26,Nouveau
+a0669169-86cd-40b7-99f5-e32571ff30bf,Franck Mendès,lleclerc@example.org,Oujda,2024-10-23,Nouveau
+47d8a104-2676-45ae-a0a3-85c020a59b60,Éléonore-Susan David,laurenceferrand@example.net,Meknes,2024-10-13,VIP
+f3e9cec5-938f-479d-a822-d9ee8fd0d3f6,Benjamin Mercier,denise51@example.org,Rabat,2026-02-22,Nouveau
+6c5a886e-9b81-4450-869a-7eee27c0cfe5,Pierre Hervé,baubry@example.com,Marrakech,2024-10-29,VIP
+99de1fc1-a1ca-4e0a-9b8d-eeac86c45204,Sébastien-Gérard Rocher,constancemartins@example.com,Agadir,2024-09-21,Nouveau
+50c8ed60-77e9-47a5-b4bb-b1599ec6fbfc,Célina de Legendre,antoinettechauveau@example.com,Marrakech,2025-02-24,VIP
+2c66eceb-2ee4-48a5-96a1-0bd9796bf255,Philippe Renault,annebenoit@example.net,Casablanca,2025-06-29,Standard
+1a1da221-bea7-42f2-8a1d-398e5eefb3db,Julie Jean,hthomas@example.com,Casablanca,2025-05-09,VIP
+d43fa995-9f55-4888-87cc-9547347c1638,Bernard Seguin,kleinsophie@example.com,Fes,2024-06-27,VIP
+f433627d-60ed-464e-a86a-adb3f97a640a,Gabriel Andre,claire79@example.org,Agadir,2024-10-14,Standard
+c9ea04a0-923d-45f1-a604-0c34563a1ca9,Stéphane Simon,renaudzacharie@example.org,Tetouan,2025-12-03,VIP
+160609dd-21a0-4801-91cf-9fafd1b9ed24,Élise Thomas,loiseauandree@example.com,Marrakech,2025-11-10,Standard
+5f2e7dbb-ea87-4bcd-8e97-12bfaefd2a4b,Margaret Le Regnier,martinezmarthe@example.com,Casablanca,2025-11-08,Nouveau
+1534615d-7cca-4478-a1bb-92213bcb295e,Christophe-Martin Gilbert,constance28@example.com,Agadir,2025-03-15,Nouveau
+63d18c40-8506-45db-bc3c-70e184601d9b,Étienne Bodin,frederique66@example.com,Fes,2025-08-10,VIP
+019b419c-3e1a-4f82-a377-645d8c8950fc,Benjamin Diallo du Jacquot,dumassusanne@example.com,Rabat,2025-04-14,VIP
+cf256c1e-16da-4525-8cf2-acea5834d834,Véronique Maillard-Martin,celinebernard@example.net,Oujda,2025-09-25,VIP
+5ce19536-d468-420b-9342-611c472ccb51,Adrienne Chauvet,danielbernadette@example.com,Oujda,2025-05-17,Standard
+f2b0af09-2815-4090-b687-3da915b88631,Anouk Monnier,bretonnathalie@example.net,Fes,2025-09-24,VIP
+e403292d-adda-4074-98c6-bf06a5d50020,Susanne Rivière,tpereira@example.net,Fes,2025-03-28,Standard
+dd36f9b4-31c5-4b64-a43a-22cdf3718558,Robert Masse de la Renaud,lerouxalice@example.net,Tanger,2026-02-28,Standard
+ca9a48e8-40ce-482a-b838-e8e5ecc75d7e,Caroline Grondin,henri87@example.org,Agadir,2024-07-23,Nouveau
+462cb020-0f95-422d-90b9-4b38169c0e48,Grégoire Guillou,zacharie96@example.net,Meknes,2024-06-14,Nouveau
+ad599ccd-9e94-4b29-880d-edb248cad6bd,Bernadette de la Leduc,agathebecker@example.com,Agadir,2026-04-12,VIP
+cb10d2d8-bba8-4cf2-9a6c-21b3ff63cef0,Édith Leconte,gschneider@example.net,Tanger,2025-11-09,Nouveau
+b83e95fa-b2df-4b08-9066-afd8adc9ea46,Olivie Jacob-Valette,margaud94@example.net,Tanger,2026-04-01,VIP
+a8d7dcab-9da7-450f-85b4-b380f0048649,Isabelle Denis,morenomarine@example.org,Tetouan,2025-02-20,Standard
+3c2b64db-2ea2-4e4f-ac6d-db42389ae2c0,Caroline Lemonnier-Ribeiro,elodie77@example.com,Agadir,2025-02-18,Nouveau
+e1ee422d-d51a-4a96-b627-ad95e6b4e6f2,Zoé Laurent,michel35@example.org,Kenitra,2026-01-12,Standard
+8296db2e-327a-4a0d-90d1-843a0ddc10d4,Christiane Leclercq,aureliethomas@example.net,Tetouan,2025-10-28,Standard
+e47030f3-6b1b-4347-8d7e-ce5267037f14,Laurence du Vidal,ngonzalez@example.net,Casablanca,2024-05-15,Standard
+73a42509-2cf8-4365-b32a-48c5b9195573,Marc Delattre,jeanne36@example.net,Casablanca,2024-11-24,Nouveau
+761309cf-4814-4282-b1df-e4522847997c,Nathalie Nguyen,nbesson@example.com,Fes,2025-05-03,Standard
+19644854-34cd-41a2-b264-adb6a479eba3,Martin Guillon,christiane86@example.com,Rabat,2024-06-29,Standard
+3f1a2fad-45dc-4e47-b4f0-4b3408d9306e,Gabrielle Besnard,celine98@example.net,Tetouan,2025-06-23,Nouveau
+aecbaa0a-e852-486a-bbf4-b1ad1288d833,Alain Michel,mercierauguste@example.net,Rabat,2025-07-07,Nouveau
+9dbe8817-a96c-45c3-af38-8bf2bb7c1772,Lucie de Masson,remy22@example.net,Tanger,2024-06-27,Standard
+a44b8ddf-f4d2-4b5f-b4cb-cf2718471a53,Théophile Jacquot,grenierdiane@example.com,Agadir,2025-03-24,Nouveau
+2c6bae3e-7dff-4104-9504-892e6bb52e21,Timothée-Benjamin Mahe,adelaide83@example.net,Tanger,2024-10-20,VIP
+d8b8d36f-eb4d-4d5e-83a8-b152cc4fbff3,Paul Riou,droux@example.org,Fes,2025-03-06,Nouveau
+202cd41f-a05f-413a-ab4c-a9eae45cbc24,Stéphane-Paul Ledoux,bruneaujuliette@example.net,Meknes,2024-06-16,Nouveau
+edae74c2-b8a8-4cd2-9826-86b816975db8,Gérard Rivière,jerome42@example.com,Marrakech,2024-08-18,Nouveau
+816edebe-d450-4bcd-8d25-148e6c98b060,Marine Colas,jean80@example.org,Tanger,2025-03-21,Nouveau
+07424b3b-288c-4636-beb5-a64f1a5f68f0,Constance Dias,emmanuelle36@example.com,Casablanca,2025-07-03,Standard
+d9bb6037-1a35-4c82-b5aa-af13326741c5,Jacqueline Gillet,jgodard@example.net,Fes,2025-02-24,Nouveau
+a1f32e1c-ef59-4389-a519-d064ba3481e7,Tristan Dumont,nicolasloiseau@example.org,Tetouan,2024-07-09,Standard
+40c0e611-df65-4292-9e91-009756164b32,Christine Pichon-Marty,brigittealbert@example.org,Oujda,2025-02-12,Standard
+4f11131f-330f-4f83-ad48-1e6f03eaa9fb,Michel Humbert,amaillet@example.com,Fes,2024-12-03,Standard
+c9966b20-b159-47ef-ab1b-2b147fb28729,Isaac-Daniel Laroche,reynaudmargaret@example.org,Marrakech,2024-07-05,VIP
+aa21c8e7-802b-493c-896a-6e5ee4abcf4b,Noël Ribeiro de Barre,perezluce@example.org,Tanger,2024-11-29,Nouveau
+406014e0-afb9-481c-b7b6-334be5ec5685,Simone Pires,zacharie01@example.com,Tetouan,2025-06-01,VIP
+b81026d3-8ee4-47c7-9fdf-30a3c071e624,Anaïs Richard Le Ribeiro,claire18@example.net,Fes,2024-06-21,Standard
+af06f55f-c4d3-40ea-88a9-a65410cc6c57,Emmanuel Adam,capucine69@example.org,Fes,2025-10-19,VIP
+b755a7f5-e241-4766-b8a3-f030912fc36a,Roland Hamon,boulayhonore@example.com,Casablanca,2026-03-24,VIP
+1bd364ed-ead8-47da-83af-6fa5018f95d8,Guillaume Thibault-Carlier,vgilles@example.org,Oujda,2024-08-23,VIP
+62050069-604a-4d29-9950-4cc12908439c,Anastasie de Jourdan,robertdos-santos@example.org,Oujda,2025-03-12,Nouveau
+eb40cba8-1257-415e-b660-600890354f36,Patricia Berger,pthierry@example.org,Tetouan,2025-10-23,Nouveau
+eaa82351-eaec-48bc-96e9-0d880f75a6c4,Patrick Techer,aurelie76@example.net,Meknes,2024-12-20,Standard
+a53dc023-2459-4f9d-8f62-aab96c354b45,Marianne Jacob,leonlemonnier@example.com,Fes,2025-12-10,Nouveau
+2625211e-670a-47bc-b128-3e7d03a03e0e,Isaac Riou-Allard,timothee79@example.net,Casablanca,2026-01-21,Standard
+532df9b7-c9ba-4362-a288-689cd2b6d255,Patrick Couturier,fmichel@example.net,Fes,2025-11-11,Nouveau
+c05f6e65-bbf1-4d23-a4fc-4b871ec9d61d,Audrey-Nathalie Millet,boulaycecile@example.org,Kenitra,2025-01-20,VIP
+8329a8b0-c1ce-4378-9cd9-d4397776a022,Alice Le Pascal,wgoncalves@example.net,Kenitra,2025-08-28,VIP
+353b3143-1ada-4fba-8767-e17b8ab17279,Louise Brun,anoukberger@example.org,Oujda,2025-12-25,Standard
+d1fc61fd-4c5b-4efe-98e1-e09860841b40,Olivie Vidal,hle-goff@example.com,Kenitra,2024-10-15,Nouveau
+7cbcc880-e36f-46f7-9185-d968be994bb1,Caroline Michaud de la Prévost,michel74@example.net,Agadir,2025-02-11,Nouveau
+307396a8-6903-486c-b14e-40d6a82e8693,Caroline-Astrid Lambert,igaillard@example.com,Kenitra,2025-02-28,Nouveau
+7aa9cd1e-2c85-4237-a847-cd4ee6ae3698,Aimé Olivier-Arnaud,claudineguillon@example.org,Oujda,2025-11-29,Nouveau
+1aa69687-c98c-4c58-a4ed-790589376ade,Thérèse Ferreira,annehumbert@example.com,Oujda,2025-02-04,Standard
+c8afa126-2725-412e-9978-d8a48af0c93d,Susan Boulanger,frederic66@example.net,Fes,2024-07-27,Standard
+489343d4-c870-4c59-a976-00fc26b2519f,Alix Diaz,marceldumont@example.com,Kenitra,2024-12-30,Nouveau
+dd71f827-dab5-4e9f-b642-999887e9ffd8,André Gilles,boulangerphilippine@example.net,Fes,2025-08-02,Standard
+5175caa7-bfc8-4317-9e45-5bdc0eae9a67,Alfred Le Joly,hde-sousa@example.com,Rabat,2025-07-22,VIP
+92f0941d-5237-4ed5-9510-e6d6b29fca75,Tristan Langlois,juliepayet@example.net,Tanger,2025-06-01,Standard
+3ed259f9-7555-44ca-a668-3599906a60bd,Théodore Dupont,gauthiernoel@example.net,Kenitra,2026-02-17,VIP
+d7bf7bdd-7b9e-480f-9786-a1d454c45a84,Georges Guérin Le Perret,anaishoarau@example.org,Marrakech,2025-09-16,Standard
+b2db3d15-30e6-4e30-816d-36e879f20111,Gabriel de la Gay,fischerjeannine@example.net,Marrakech,2024-05-17,VIP
+05bc7128-4ba6-4170-a5d8-3e82b5d666fd,Patrick Carre,ribeirosuzanne@example.net,Rabat,2025-03-12,Standard
+79c69afd-08ae-4cd7-aa7f-6289854a7e08,Paul du Blanc,cohenpaul@example.net,Agadir,2024-11-01,Standard
+8e3deb22-6b2b-4ff8-a932-694612f91120,Arthur-Michel Roux,ojoubert@example.com,Meknes,2026-03-08,VIP
+fcd68e19-3fb2-46e3-9c5b-aa0747013355,Guy Lelièvre,rcharpentier@example.com,Meknes,2025-04-07,Nouveau
+73456809-5ffc-4e22-a852-15a42cb2a576,Cécile De Oliveira,alexpereira@example.net,Casablanca,2024-09-28,Standard
+1f55fdd0-9497-4c58-ac5e-36264ddaa946,Augustin-Emmanuel Da Silva,mauricebertin@example.org,Oujda,2026-05-04,Standard
+a2d88e69-7e33-471d-a54a-e30429edc9dd,Pierre Albert,cvallee@example.net,Tanger,2025-04-06,Standard
+ff8ab308-8b41-43c4-abae-f7cc3aa080a5,Laetitia du Hebert,benjamin25@example.com,Kenitra,2024-10-28,Nouveau
+6b91c889-1b4c-45d4-a551-9c1aaaed8787,Anastasie Martins,robingabriel@example.com,Fes,2024-12-27,VIP
+ca630f94-c67b-4779-9135-e298ffe7798e,Agnès David-Lecomte,thibautrodrigues@example.org,Tanger,2025-02-18,Standard
+d121d608-22fe-4e61-a2d2-2969eb1e1d64,Bertrand Morel,penelope43@example.net,Casablanca,2025-04-07,Standard
+89fc0aef-dca3-43f3-9aa9-95305e8e59ff,Gabrielle Grenier,zhernandez@example.com,Meknes,2025-11-22,Standard
+1f5971c4-ae08-484c-969d-23d0892e066e,Marcelle du Gilles,victoirelemoine@example.net,Marrakech,2024-08-11,Nouveau
+b73f420d-b007-4353-8dac-550e70011c05,Gérard Berger de la Foucher,etiennecamus@example.net,Casablanca,2025-04-02,Nouveau
+e7e52e95-2c2c-4af1-b30c-b01a5d869172,Gabriel Godard,valerie82@example.net,Tetouan,2024-07-01,VIP
+8e7fefb1-7cfb-4111-ab37-280356ade08b,Thibault Maréchal-Labbé,cgarcia@example.org,Rabat,2024-07-21,Standard
+cd63a327-0e69-4b81-8626-a74243de0d90,Hugues Leclercq Le Lesage,ameliephilippe@example.net,Marrakech,2025-01-23,VIP
+670e1215-9e3a-4847-a42c-43a2e4826b56,Laure Rocher,michelle46@example.net,Casablanca,2025-08-17,Standard
+b1a95a98-5b81-44c4-abff-2957a11aca1d,Aurélie Lenoir,roussetvictor@example.com,Agadir,2025-10-06,Standard
+ed11393f-38f2-40ea-a3be-82b326a657ab,Rémy Masse,martinerousset@example.org,Agadir,2025-05-30,Standard
+f9dbf6c9-0e8e-432e-b650-139a52a6ea06,Emmanuelle Dupont,kherve@example.com,Tanger,2025-03-05,Standard
+60291e25-6deb-40c8-9c6c-fc4980203a87,Élise Baudry de Bourgeois,gilleschantal@example.com,Rabat,2025-01-14,VIP
+a66d8002-374f-4030-aefb-3188470cfcef,Chantal Guillot-Weber,lteixeira@example.org,Kenitra,2026-03-18,Standard
+24645fb6-ce0f-44f0-97db-e06eed361741,Amélie Cordier,gimenezanne@example.com,Fes,2024-07-14,VIP
+4a25899d-d303-4048-ac8e-75b133333959,Luce Cohen de Lemoine,imoreau@example.org,Casablanca,2026-04-09,VIP
+4f6f6aa7-28ad-4095-a109-3a721c4ddd76,Louis Girard,ndelmas@example.net,Fes,2026-04-20,Nouveau
+5311fa1b-9a38-4692-8e4e-d3674f6f2a10,Olivie Mallet,gillesmaryse@example.org,Marrakech,2025-09-08,VIP
+f0468b01-47d1-451f-a3fa-6579725f822c,Jérôme Lucas,nathalie37@example.com,Oujda,2024-06-24,VIP
+4beca570-d22b-4c99-80b1-30a232534120,Bernard Lefèvre de Michel,rene33@example.org,Tetouan,2025-09-29,Standard
+9aa67c9f-4c85-4ba6-8498-9fe0037bfa07,Henriette Potier,sabine78@example.org,Tanger,2025-04-28,VIP
+c88a4816-3fc1-4be2-a6a0-a90d2e42e1bb,Timothée Le Le Goff,alixjacques@example.org,Tetouan,2024-08-27,Nouveau
+7c791ee3-46a0-46db-8d66-0ec383bee254,Claudine-Olivie Baron,lucepruvost@example.com,Rabat,2025-11-24,Standard
+e3acd8bb-6fdf-4240-9f6e-8ccd97955614,Anastasie De Sousa,merlegabrielle@example.com,Rabat,2024-09-25,VIP
+c55702d3-5021-41d2-9c8e-ea430ee9d14e,Martin Pelletier,hortenseblondel@example.net,Tanger,2024-09-28,Nouveau
+94101125-f9ec-4ab0-9af2-6bf474b3273c,Robert Regnier,alexandriacarpentier@example.org,Meknes,2025-03-30,Nouveau
+1994d665-37ea-4c69-90df-4c311ee92957,Odette Lopez,perretmarcelle@example.net,Fes,2026-02-22,Nouveau
+8e7d80b3-9b46-4720-949e-d1e0bc4d4a3f,Michel Bigot,ohoarau@example.net,Fes,2026-01-26,Nouveau
+65d79b64-bd47-4d82-841b-9460ee8fc176,Noël-Guy Lopes,sgoncalves@example.com,Tanger,2024-06-09,Nouveau
+8e6bf42c-c9d9-46fc-b91d-9bfa41a80ed7,Suzanne Dupont,bparis@example.com,Rabat,2024-10-08,VIP
+efb8781e-ca4a-4b84-8f3f-bac7a89329b8,Édith Ribeiro,eklein@example.net,Agadir,2024-11-11,Standard
+46b99c33-8f87-42d5-abe6-21305b45b82a,Matthieu-Patrick Vallée,srossi@example.com,Agadir,2026-03-01,Nouveau
+8833b9ca-013d-4973-8e1b-4fedc291c39a,Christophe Adam de Dupré,christine23@example.org,Agadir,2026-04-28,Standard
+54d54e79-33ca-454b-af89-fd328492f011,Alexandrie Louis,humbertgeorges@example.org,Oujda,2026-01-22,Standard
+e1ed5ea4-4e6f-4874-b9e1-6ded8b0384e9,Catherine Benard,qfischer@example.org,Agadir,2024-07-29,Standard
+2da565c8-1f5d-4ed2-9501-5f097e18e54c,Théodore Michaud,bazinmarie@example.net,Marrakech,2025-02-19,VIP
+4a15d5f8-0466-40e5-9416-762fa45a5d34,Corinne Rémy-Godard,olivie64@example.net,Kenitra,2024-07-13,Standard
+f387c30b-40c7-459d-bb86-ef21d0ed9486,Monique Tessier,jle-goff@example.org,Tetouan,2024-11-05,Standard
+1db42a26-9d17-4eeb-a5e4-c3454d07113d,Matthieu Lecomte,yves90@example.net,Oujda,2025-02-18,Nouveau
+1e071cb0-15cf-4064-82b2-b3ccc2311605,Alexandrie Roger,grondinmarcelle@example.net,Tetouan,2025-08-09,Standard
+ad56d794-ac08-4f14-bf98-345bc1bbc140,Denis Lelièvre-Petitjean,uleroy@example.net,Fes,2026-02-11,Standard
+8911c016-4a9f-403f-9066-5bf23e2b18b1,Michelle Gauthier,hortensebenard@example.net,Oujda,2025-09-03,Standard
+f30f8763-db38-4132-89dc-1be3d0365b3f,Marthe-Margot Marie,noelmaillard@example.com,Tetouan,2024-08-24,Nouveau
+c8b5570e-7f1f-4909-a84d-c36cb6f1e7ef,Vincent Grégoire,alexandre55@example.org,Meknes,2025-05-31,VIP
+60b2a9b4-99c5-4699-8ad1-b461980e5307,Odette de la Delmas,marcelle55@example.org,Oujda,2025-06-12,VIP
+2f201f91-5295-4072-9699-d4eeaae911dc,Nicolas Tessier Le Becker,thierry98@example.com,Oujda,2025-10-05,Standard
+ffea8192-78ff-475d-8faa-76edeb06a58f,Suzanne Morvan,fnoel@example.com,Tanger,2025-05-27,Standard
+a7c5e255-d84f-4220-9396-ee6587377d22,Lucy Bruneau-Da Costa,yvesdavid@example.org,Tetouan,2024-05-22,Standard
+f66f00a1-e109-4109-8202-35d649524b5d,Marc-Paul Barre,richard08@example.net,Casablanca,2024-11-27,VIP
+773e0ed7-2568-4348-842a-d5a89d7259e7,Camille Guillaume,duprebernadette@example.net,Fes,2025-03-20,Standard
+8033ae6d-c293-494f-ae43-27576e082a84,René Meyer,richard08@example.net,Fes,2024-06-02,Standard
+85124c7a-4aee-40df-bb02-097b0352cab2,Mathilde Morin-Cousin,valentine59@example.org,Oujda,2025-02-06,VIP
+96d6b6e8-83c5-46f2-831d-92ca838011f7,Jean Bertrand de la Grondin,duprebernadette@example.net,Tanger,2025-09-26,Standard
+cb3dc7c3-7695-40d7-92cc-6e817bcf73e3,Benjamin Maréchal,mauricedias@example.com,Fes,2025-07-01,Nouveau
+cb7f98d7-e95d-45f4-89c8-590b2d10be4c,Philippine du Benoit,nathaliebouvier@example.net,Agadir,2025-01-11,Nouveau
+ca4bbdcf-5f32-4650-8272-9e44b434cfc4,Bertrand Mace Le Vidal,vincent66@example.org,Agadir,2025-03-01,Nouveau
+a8fc1804-912e-498b-88b2-2a5bd8508f36,Robert Sauvage de la Jacob,richard08@example.net,Agadir,2025-05-15,Nouveau
+438225e9-6a03-4a6e-a02d-045212343515,Olivie Lebon,frederic96@example.com,Tanger,2025-07-01,Standard
+fd76807b-c288-4ec5-ba75-a91e995a964e,Sébastien Clément,bramos@example.net,Rabat,2025-10-25,Standard
+de56c2d3-8b9b-4a09-b85d-68c60b80d69c,Richard de la Maurice,whernandez@example.net,Kenitra,2024-06-03,VIP
+c62e25ec-f77f-45e9-9055-de4ce80aec29,Caroline Payet,louise78@example.net,Fes,2024-12-31,Standard
+5a12003d-5d8e-404e-9017-b4c2a6fee7a9,Thérèse Colas-Chartier,wagnervictor@example.org,Tetouan,2024-11-19,Nouveau
+c5b8534e-6060-4e4e-b5ff-973c21d94c0d,Suzanne Mahe,noelalves@example.net,Rabat,2025-10-24,Standard
+38798ed9-5195-41d3-89d9-f79d6990c887,Nicolas Paris,bramos@example.net,Agadir,2025-11-08,Standard
+77211979-4483-4af9-a8d0-8bcf8e684357,Joséphine Delattre,tvallet@example.org,Kenitra,2026-01-01,Standard
+3944da14-e54b-41d8-8459-ccc8dd8651a6,Jacqueline Michel,hgimenez@example.com,Casablanca,2024-10-21,Standard
+4012564e-0cf8-4e03-a4fd-142e0b7b951b,Marine Bonnet,mauricedias@example.com,Marrakech,2024-07-26,Standard
+db0a837f-6ffa-4438-8afb-660db0285016,Émile Didier de Baudry,whernandez@example.net,Casablanca,2024-09-30,Standard
+0098448f-5542-4ce0-bf54-271ad6f01472,André Pierre,eleonorepinto@example.net,Oujda,2025-02-13,Standard
+5d810db8-7cfa-421a-8388-1777c28767ce,Gilles Lemonnier,pgoncalves@example.net,Casablanca,2025-08-25,Standard
+5ae56f93-f977-4574-8d40-f0bf3a9e6214,Guy Muller,whernandez@example.net,Rabat,2025-03-26,Standard
+3f83d9da-4d26-471b-9799-0beafe070921,Alfred Thomas,duprebernadette@example.net,Tetouan,2024-08-04,Nouveau
+ae3d83e8-1b4a-46ab-9304-94de412d2837,Adélaïde Giraud-Royer,hgimenez@example.com,Marrakech,2025-12-09,Nouveau
+ab71398f-599a-4752-b6ec-e276e4560907,Benjamin Rossi,noelalves@example.net,Rabat,2025-08-29,VIP
+d876d413-5cc6-4aec-82d5-8d99a2ee6d37,Gilbert De Oliveira,richard08@example.net,Meknes,2024-08-28,Nouveau
+7b7a76d2-f612-4ef9-91c0-f8ef74520066,Suzanne Bousquet,ylesage@example.net,Tetouan,2025-09-21,Nouveau
+3615a6c8-be50-4b5f-9d02-2f705a46e774,Julien Benoit,wpons@example.com,Oujda,2025-02-11,Standard
